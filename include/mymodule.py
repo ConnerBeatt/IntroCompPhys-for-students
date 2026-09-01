@@ -14,3 +14,7 @@ def main():
 # main is called once when the script is executed.    
 if __name__ == '__main__':
     main()
+
+def pee():
+    ''' Another test function. '''
+    return 2
