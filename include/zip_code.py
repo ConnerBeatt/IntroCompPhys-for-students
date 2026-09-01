@@ -7,9 +7,9 @@ import os
 import shutil
 
 def poop():
-    return 2
+    return 4
 
-# solutions_dir = r'C:\Users\conne\phys241\IntroCompPhys-for-students\src\solutions'
+solutions_dir = r'C:\Users\conne\phys241\IntroCompPhys-for-students\src\solutions'
 
 lastname = 'Beatty'
 
@@ -19,7 +19,7 @@ def make_tar(x):
     temp_folder = f"{x:02d}_temp_folder"
     os.makedirs(temp_folder, exist_ok=True)
 
-    src_dir = 'src'
+    src_dir = solutions_dir
     for filename in os.listdir(src_dir):
         if filename.startswith(f"{x:02d}_"):
             shutil.copy2(os.path.join(src_dir, filename), os.path.join(temp_folder, filename))
